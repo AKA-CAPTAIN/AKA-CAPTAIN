@@ -1,6 +1,6 @@
 ### CAPTAIN
 
-Self-taught developer from Iraq. I build small, fast desktop apps and tools, and I am currently building **LCN**, a small programming language for scripting, system tools and data work.
+Self-taught developer from Iraq. I build small, fast desktop apps and tools.
 
 **Desktop apps** (Rust + Tauri, Windows)
 - [PinClean](https://github.com/AKA-CAPTAIN/PinClean) - lightweight Pinterest client
