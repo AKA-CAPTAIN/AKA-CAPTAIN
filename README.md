@@ -1,7 +1,7 @@
 # CAPTAIN
 
-Self-taught developer from Iraq. I mostly build small desktop apps in Rust and
-Tauri, and whatever else a project needs: C++/Qt, Python, Node, Bash.
+I build small desktop apps and CLI tools. Mostly Rust and Tauri, C++/Qt when
+it fits, Python for the quick stuff.
 
 Things I've put on here:
 
